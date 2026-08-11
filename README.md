@@ -1,6 +1,8 @@
+
+
 # standing-stylegan
 
-A anime full body standing generater by stylegan(https://github.com/NVlabs/stylegan).
+A anime full body standing generator by stylegan(https://github.com/NVlabs/stylegan).
 
 Still under training.
 
